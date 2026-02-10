@@ -1,0 +1,6 @@
+@AdvancedTradingApi_HostAddress = http://localhost:5058
+
+GET {{AdvancedTradingApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
